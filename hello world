@@ -1,3 +1,12 @@
 print("hello world")
 for i in range(5):
     print(i)
+
+a = 1 
+b = 2
+c = a + b
+d = {"dict1": a, "dict2": b}
+d.update({"dict3": c})
+
+
+print(c)
